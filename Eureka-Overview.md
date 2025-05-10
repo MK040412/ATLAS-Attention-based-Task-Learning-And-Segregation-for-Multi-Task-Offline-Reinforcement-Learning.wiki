@@ -45,4 +45,4 @@ Eureka has shown remarkable performance across various domains:
 
 ## Why It Matters
 
-Eureka demonstrates how LLMs can automate a crucial aspect of reinforcement learning that previously required significant human expertise. This approach makes RL more accessible and potentially more effective across various applications.
+Eureka demonstrates how LLMs can automate a crucial aspect of reinforcement learning that previously required significant human expertise. This approach makes RL more accessible and potentially more effective across various applicㅇations.
