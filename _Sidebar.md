@@ -6,7 +6,7 @@
 
 ### 팀원별 논문 리뷰
 
-* [박종일 (aosdbfc)](박종일-논문-리뷰)
+* [강민규 (MK040412)](강민규-논문-리뷰)
 * [신혜주 (HyeJu99)](신혜주-논문-리뷰)
 * [임정환 (JacobYim)](임정환-논문-리뷰)
 * [AI, Robotics, and Beyond (linkurz)](linkurz-논문-리뷰)
